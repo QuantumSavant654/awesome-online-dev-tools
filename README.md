@@ -654,6 +654,7 @@ Architecture and system design diagram tools
 
 Testing utilities, playgrounds, and auditing tools
 
+- 🌐 [**Device Tool Shed Touch Screen Test**](https://devicetoolshed.com/touch-screen-test/) — Check touchpoints reported by a real device. `touch` `testing`
 - 🌐 [**JSON Validator**](https://langstop.com/json-validator) — Validate JSON documents. `json` `validator`
 - 🌐 [**Lighthouse**](https://developer.chrome.com/docs/lighthouse) — Web page auditing tool. `testing` `performance` `seo` [![Open Source](https://img.shields.io/badge/-open--source-3EAA3E?logo=opensourceinitiative&logoColor=white)](https://opensource.org/licenses/Apache-2.0) [![Popular](https://img.shields.io/badge/-popular-FF6B35)](https://github.com/QuantumSavant654/awesome-online-dev-tools)
 - 🌐 [**PageSpeed Insights**](https://pagespeed.web.dev) — Page speed analysis. `performance` `speed` `analysis` [![Popular](https://img.shields.io/badge/-popular-FF6B35)](https://github.com/QuantumSavant654/awesome-online-dev-tools)

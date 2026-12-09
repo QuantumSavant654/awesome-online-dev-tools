@@ -1768,6 +1768,31 @@
           ]
         },
         {
+          "name": "Photo Tool Shed Image Compressor",
+          "url": "https://phototoolshed.com/image-compressor/",
+          "description": "Compress photos locally in the browser and compare file sizes.",
+          "category": "image-tools",
+          "tags": [
+            "image",
+            "compression",
+            "privacy"
+          ],
+          "license": "Proprietary",
+          "pricing": "free",
+          "opensource": false,
+          "features": [
+            "Image compression in the browser",
+            "File size comparison"
+          ],
+          "useCases": [
+            "Reduce the size of images for web publishing"
+          ],
+          "lastUpdated": "2026-12-09",
+          "badges": [
+            "browser-based"
+          ]
+        },
+        {
           "name": "Photopea",
           "url": "https://www.photopea.com",
           "description": "Advanced online image editor.",

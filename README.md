@@ -669,6 +669,7 @@ Text utilities, counters, and manipulators
 - 🌐 [**Code Beautify Text Tools**](https://codebeautify.org/text-formatter) — Text formatting and manipulation tools. `text` `formatter` `cleaner`
 - 🌐 [**Convert Case**](https://convertcase.net) — Text case converter. `text` `case` `converter`
 - 🌐 [**Diff Checker**](https://www.diffchecker.com) — Online text diff tool. `diff` `text` `comparison` [![Popular](https://img.shields.io/badge/-popular-FF6B35)](https://github.com/QuantumSavant654/awesome-online-dev-tools)
+- 🌐 [**Text Tool Shed**](https://texttoolshed.com/) — Count words, compare drafts and clean pasted text locally. `text` `comparison` `cleaner`
 - 🌐 [**Text Mechanic**](https://textmechanic.com) — Text manipulation tools. `text` `manipulation` `tools`
 - 🌐 [**Word Counter**](https://langstop.com/text-utils/word-counter) — Count words in your text. ✦ Real-time, Character count `text` `counter` `words`
 
